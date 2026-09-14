@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Ram Event & Flower Decoration | Bansur</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Dynamic Glass Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fas fa-crown gold-icon"></i>
+            <h2>SHRIRAM <span>EVENTS</span></h2>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta">
+            <a href="tel:9024055240" class="btn-head"><i class="fas fa-phone-alt"></i> Call Now</a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <!-- Left Column: Shop Details & Branding -->
+            <div class="hero-left">
+                <div class="blessing-badge">
+                    <i class="fas fa-om"></i> ॥ श्री गणेशाय नमः ॥ | जय श्रीराम
+                </div>
+                <h1 class="brand-title">SHRIRAM EVENT <span>& FLOWER DECORATION</span></h1>
+                <p class="hero-subtitle">शाही सजावट के स्पर्श से आपकी शादियों और समारोहों को बनाएं यादगार।</p>
+
+                <div class="owner-glass-card">
+                    <div class="info-row">
+                        <i class="fas fa-user-tie"></i>
+                        <div>
+                            <span class="label">Proprietor</span>
+                            <span class="val">Robin Saini</span>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-phone-volume"></i>
+                        <div>
+                            <span class="label">Contact Line</span>
+                            <span class="val"><a href="tel:9024055240">9024055240</a></span>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="label">Location</span>
+                            <span class="val">Kotputli Road, Subhash Chowk, Bansur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="https://wa.me/919024055240?text=Hello%20Shri%20Ram%20Events,%20I%20want%20to%20book%20decoration%20services."
+                        target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Booking
+                    </a>
+                    <a href="tel:9024055240" class="btn btn-gold">
+                        <i class="fas fa-headset"></i> Direct Call
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="royal-frame">
+                    <div class="frame-border-glow"></div>
+                    <!-- Replace 'owner-pic.jpg' with your photo -->
+                    <img src="Screenshot 2026-09-10 063116.png" alt="Robin Saini Owner Photo" id="owner-img">
+                    <div class="owner-badge">
+                        <h4>Robin Saini</h4>
+                        <p>Event Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: About Us -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <span class="section-tag">ABOUT</span>
+            <h2 class="section-title">शाही सजावट, बेहतरीन अनुभव और बेजोड़ विशेषज्ञता के साथ आपके हर समारोह को खास बनाना।
+            </h2>
+            <p class="about-desc">
+                हम Bansur और आसपास के क्षेत्रों में luxury wedding entries, floral arches, stage decorations, theme
+                Haldi-Mehndi सजावट और डिज़ाइनर Car डेकोरेशन की विशेष सेवाएँ प्रदान करते हैं।
+            </p>
+
+            <div class="about-grid">
+                <!-- Card 1: Flowers -->
+                <div class="about-card clickable-card" onclick="openFeatureGallery('flowers')">
+                    <div class="card-icon"><i class="fas fa-spa"></i></div>
+                    <h3>ताज़े फूल <span class="click-hint"><br><i class="fas fa-images"></i> Photos Dekhein</span></h3>
+                    <p>हर सजावट के लिए हाथ से चुने गए खूबसूरत गुलाब, गेंदे और ऑर्किड के ताज़े फूल, जो आपके समारोह को और
+                        भी
+                        शानदार बनाते हैं।</p>
+                </div>
+
+                <!-- Card 2: Entries -->
+                <div class="about-card clickable-card" onclick="openFeatureGallery('entries')">
+                    <div class="card-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <h3>शानदार एंट्री <span class="click-hint"><br><i class="fas fa-images"></i> Photos Dekhein</span>
+                    </h3>
+                    <p>Dry ice smoke, pyro fireworks, and miller wheel cold spark entries.</p>
+                </div>
+
+                <!-- Card 3: Pricing -->
+                <div class="about-card clickable-card" onclick="openFeatureGallery('setups')">
+                    <div class="card-icon"><i class="fas fa-award"></i></div>
+                    <h3>बेहतरीन कीमतें <span class="click-hint"><br><i class="fas fa-images"></i> Photos Dekhein</span>
+                    </h3>
+                    <p>आपके बजट के अनुसार Customized theme setups, ताकि आपको मिले शानदार सजावट और बेहतरीन अनुभव।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-up Photo Lightbox Modal for About Cards -->
+    <div id="featureModal" class="feature-modal">
+        <div class="modal-body">
+            <span class="close-feature-modal" onclick="closeFeatureGallery()">&times;</span>
+            <h3 id="featureModalTitle">Gallery Title</h3>
+            <div class="feature-gallery-grid" id="featureGalleryGrid">
+                <!-- Dynamic Images will be inserted here via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 3: Premium Services -->
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <span class="section-tag">OUR SPECIALTIES</span>
+            <h2 class="section-title">Signature Services</h2>
+            <div class="services-grid">
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('dryIce')">
+                    <i class="fas fa-snowflake"></i>
+                    <h3>Dry Ice Entry <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Cloud-like dense fog entry for couples.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('miller')">
+                    <i class="fas fa-circle-notch"></i>
+                    <h3>Miller Entry <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Spinning floral wheel sparkler effect.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('pyro')">
+                    <i class="fas fa-fire-flame-curved"></i>
+                    <h3>Pyro Cold Sparks <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Safe & dramatic stage sparkler entry.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('royalEntry')">
+                    <i class="fas fa-heart"></i>
+                    <h3>Royal Wedding Entry <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Traditional Doli & Theme bridal walk.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('haldiMehndi')">
+                    <i class="fas fa-sun"></i>
+                    <h3>Haldi Mehndi Decor <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Vibrant yellow & floral festive themes.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('mandapStage')">
+                    <i class="fas fa-archway"></i>
+                    <h3>Mandap & Stage Decor <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Exquisite mandap floral drapes.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('carDecor')">
+                    <i class="fas fa-car-side"></i>
+                    <h3>Car Floral Decor <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>Luxury bridal car floral styling.</p>
+                </div>
+
+                <div class="service-box clickable-service" onclick="openServiceGallery('djSound')">
+                    <i class="fas fa-music"></i>
+                    <h3>DJ & Sound Systems <span class="click-hint"><i class="fas fa-images"></i> Photos</span></h3>
+                    <p>High-bass sound and lighting setups.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-up Photo Lightbox Modal for Services -->
+    <div id="serviceModal" class="feature-modal">
+        <div class="modal-body">
+            <span class="close-feature-modal" onclick="closeServiceGallery()">&times;</span>
+            <h3 id="serviceModalTitle">Service Gallery</h3>
+            <div class="feature-gallery-grid" id="serviceGalleryGrid">
+                <!-- Dynamic 2 Images loaded via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: Packages -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <span class="section-tag">BOOKING PACKAGES</span>
+            <h2 class="section-title">Popular Event Combos</h2>
+            <div class="packages-grid">
+                <div class="pkg-card">
+                    <div class="pkg-header">
+                        <h3>Haldi & Mehndi Setup</h3>
+                        <span class="price-subtitle">Festive Special</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle"></i> Yellow Drape Backdrop</li>
+                        <li><i class="fas fa-check-circle"></i> Floral Canopy & Jhula Option</li>
+                        <li><i class="fas fa-check-circle"></i> Haldi Brass Pot & Umbrellas</li>
+                        <li><i class="fas fa-check-circle"></i> Custom Cushion Seating</li>
+                    </ul>
+                    <a href="https://wa.me/919024055240?text=Hi,%20I%20am%20interested%20in%20Haldi-Mehndi%20Combo"
+                        target="_blank" class="btn-pkg">Get Best Rate</a>
+                </div>
+
+                <div class="pkg-card featured">
+                    <div class="featured-ribbon">MOST POPULAR</div>
+                    <div class="pkg-header">
+                        <h3>Grand Wedding Package</h3>
+                        <span class="price-subtitle">Complete Solution</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle"></i> Designer Stage & Floral Mandap</li>
+                        <li><i class="fas fa-check-circle"></i> Dry Ice Fog + Pyro Entry</li>
+                        <li><i class="fas fa-check-circle"></i> Main Entrance Floral Arch</li>
+                        <li><i class="fas fa-check-circle"></i> Bride & Groom VIP Seating</li>
+                    </ul>
+                    <a href="https://wa.me/919024055240?text=Hi,%20I%20am%20interested%20in%20Grand%20Wedding%20Package"
+                        target="_blank" class="btn-pkg gold">Get Best Rate</a>
+                </div>
+
+                <div class="pkg-card">
+                    <div class="pkg-header">
+                        <h3>Car & Entry Combo</h3>
+                        <span class="price-subtitle">Style & Flair</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li><i class="fas fa-check-circle"></i> Premium Car Net & Flower Decor</li>
+                        <li><i class="fas fa-check-circle"></i> Pyro Firework Entry Guns</li>
+                        <li><i class="fas fa-check-circle"></i> Miller Rotating Sparks</li>
+                        <li><i class="fas fa-check-circle"></i> On-Site Crew Management</li>
+                    </ul>
+                    <a href="https://wa.me/919024055240?text=Hi,%20I%20am%20interested%20in%20Car%20and%20Entry%20Combo"
+                        target="_blank" class="btn-pkg">Get Best Rate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Gallery (5 Haldi, 5 Mehndi, 5 Cars) -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <span class="section-tag">OUR WORK PORTFOLIO</span>
+            <h2 class="section-title">Design Gallery</h2>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Photos (15)</button>
+                <button class="filter-btn" data-filter="haldi">Haldi Decor (5)</button>
+                <button class="filter-btn" data-filter="mehndi">Mehndi Decor (5)</button>
+                <button class="filter-btn" data-filter="car">Car Decor (5)</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- 5 Haldi Images -->
+                <div class="gallery-card haldi">
+                    <img src="image.png" class="gal-img" alt="Haldi Theme Setup">
+                    <div class="gal-overlay">
+                        <h4>Haldi Theme Setup 1</h4>
+                        <p>Yellow Floral Backdrop</p>
+                    </div>
+                </div>
+                <div class="gallery-card haldi">
+                    <img src="https://i.pinimg.com/736x/3c/f1/58/3cf1582d97752eeffda5e3a85e2adc51.jpg" class="gal-img"
+                        alt="Haldi Stage Floral Ring">
+                    <div class="gal-overlay">
+                        <h4>Haldi Ring Canopy</h4>
+                        <p>Fresh Marigold Circle</p>
+                    </div>
+                </div>
+                <div class="gallery-card haldi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8hkkWRvVNiFXPVPbTHJwrS3lYDcRcuWzHA7S3hzwKeigbx8uS12DjlUI8&s=10"
+                        class="gal-img" alt="Haldi Seating Backdrop">
+                    <div class="gal-overlay">
+                        <h4>Haldi Brass Pot Decor</h4>
+                        <p>Traditional Rajasthani Touch</p>
+                    </div>
+                </div>
+                <div class="gallery-card haldi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcB5vxRVMJ_k6mZUTBP5bGmw5AwMTgrEzP5ZSGeKOpets8G73o7UXAygsF&s=10"
+                        class="gal-img" alt="Haldi Canopy Arch">
+                    <div class="gal-overlay">
+                        <h4>Haldi Floral Arch</h4>
+                        <p>Bright Yellow & White Drapes</p>
+                    </div>
+                </div>
+                <div class="gallery-card haldi">
+                    <img src="https://5.imimg.com/data5/ANDROID/Default/2023/2/MX/BU/EM/96540617/product-jpeg.jpg"
+                        class="gal-img" alt="Haldi Stage Setup">
+                    <div class="gal-overlay">
+                        <h4>Royal Haldi Pavilion</h4>
+                        <p>Luxury Seating & Umbrellas</p>
+                    </div>
+                </div>
+
+                <!-- 5 Mehndi Images -->
+                <div class="gallery-card mehndi">
+                    <img src="https://i.pinimg.com/originals/f6/3b/04/f63b04a490940a3d53578b3c06d43e87.jpg"
+                        class="gal-img" alt="Mehndi Heart Canopy">
+                    <div class="gal-overlay">
+                        <h4>Mehndi Floral Heart</h4>
+                        <p>Multicolor Rose Canopy</p>
+                    </div>
+                </div>
+                <div class="gallery-card mehndi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQN-5YQ_tl1nl6hVzCWgKV2-0rnnn-ql6sH6KHEN3sTUT7KD4DJTuzRwFD&s=10"
+                        class="gal-img" alt="Mehndi Swing Setup">
+                    <div class="gal-overlay">
+                        <h4>Mehndi Jhula Decor</h4>
+                        <p>Swinging Floral Arrangement</p>
+                    </div>
+                </div>
+                <div class="gallery-card mehndi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-yBcucCnAm2ykWskUzii9vJbuOFcct824PYIf_FdYMQ&s=10"
+                        class="gal-img" alt="Mehndi Sitting Stage">
+                    <div class="gal-overlay">
+                        <h4>Green & Pink Mehndi Stage</h4>
+                        <p>Colorful Drape Design</p>
+                    </div>
+                </div>
+                <div class="gallery-card mehndi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQojXjfsdxrFsdZMQBJ4GIau5hIgGX3FD115TZ3sh3TYRC6SZEVv_NeIhI&s=10"
+                        class="gal-img" alt="Mehndi Traditional Wall">
+                    <div class="gal-overlay">
+                        <h4>Traditional Mehndi Booth</h4>
+                        <p>Rajasthani Mirror & Props</p>
+                    </div>
+                </div>
+                <div class="gallery-card mehndi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjD4k39mEtgZ4rpnmaqK50A4er4Dje-A34bEA7RHND-CHQFYfVofz5KUM&s=10"
+                        class="gal-img" alt="Mehndi Floral Frame">
+                    <div class="gal-overlay">
+                        <h4>Mehndi Selfie Arch</h4>
+                        <p>Interactive Photo Frame</p>
+                    </div>
+                </div>
+
+                <!-- 5 Car Images -->
+                <div class="gallery-card car">
+                    <img src="image copy.png" class="gal-img" alt="Fortuner Car Decor">
+                    <div class="gal-overlay">
+                        <h4>Fortuner Bridal Decor</h4>
+                        <p>Red Rose Hood Arrangement</p>
+                    </div>
+                </div>
+                <div class="gallery-card car">
+                    <img src="image copy 2.png" class="gal-img" alt="Ertiga Car Net Decor">
+                    <div class="gal-overlay">
+                        <h4>Ertiga Floral Ribbons</h4>
+                        <p>Blue & White Net Styling</p>
+                    </div>
+                </div>
+                <div class="gallery-card car">
+                    <img src="image copy 3.png" class="gal-img" alt="Luxury Car Rose Bonnet">
+                    <div class="gal-overlay">
+                        <h4>Luxury SUV Veil Decor</h4>
+                        <p>Pink Ribbon & Rose Clusters</p>
+                    </div>
+                </div>
+                <div class="gallery-card car">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtXi0ep-Tn46vPvUsyrz5ON4qJAPpzIrBzB5QI2g49O5HnczkvtI85PCbd&s=10"
+                        class="gal-img" alt="Sedan Car Flower Garland">
+                    <div class="gal-overlay">
+                        <h4>Classic Groom Sedan</h4>
+                        <p>Fresh Jasmine Garlands</p>
+                    </div>
+                </div>
+                <div class="gallery-card car">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS1vxxj2gFvAXIAjdYh2DxVEFGfYws2t7wOi-h0dkZCP3xk2k2cEqG2T0&s=10"
+                        class="gal-img" alt="Modern Wedding Car">
+                    <div class="gal-overlay">
+                        <h4>Modern Floral Heart Car</h4>
+                        <p>Custom Bonnet Floral Heart</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Contact & Location Form -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <span class="section-tag">GET IN TOUCH</span>
+            <h2 class="section-title">Book Your Event Date</h2>
+            <div class="contact-wrapper">
+                <div class="contact-details-box">
+                    <h3>Contact Information</h3>
+                    <p class="lead-text">Reach out to us for instant quotes and date availability.</p>
+
+                    <div class="c-item">
+                        <i class="fas fa-store"></i>
+                        <div>
+                            <strong>Shop Name</strong>
+                            <span>Shri Ram Event & Flower Decoration</span>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <i class="fas fa-user-circle"></i>
+                        <div>
+                            <strong>Event Manager</strong>
+                            <span>Robin Saini</span>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>Phone Number</strong>
+                            <span><a href="tel:9024055240">+91 9024055240</a></span>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <div>
+                            <strong>Address</strong>
+                            <span>Kotputli Road, Subhash Chowk, Bansur, Rajasthan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-box">
+                    <h3>Quick Booking Inquiry</h3>
+                    <form id="inquiryForm">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="custName" placeholder="Enter full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="custPhone" placeholder="Enter 10 digit mobile" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Select Service Needed</label>
+                            <select id="custService" required>
+                                <option value="">Choose Service Category</option>
+                                <option value="Haldi Decoration">Haldi Decoration</option>
+                                <option value="Mehndi Decoration">Mehndi Decoration</option>
+                                <option value="Car Decoration">Car Decoration</option>
+                                <option value="Wedding Stage & Mandap">Wedding Stage & Mandap</option>
+                                <option value="Dry Ice & Pyro Entry">Dry Ice & Pyro Entry</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fab fa-whatsapp"></i> Send Instant Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Royal Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="foot-logo">
+                <i class="fas fa-crown gold-icon"></i>
+                <h3>SHRI RAM EVENTS</h3>
+            </div>
+            <p>Best Wedding Decorator in Bansur, Alwar Region. Turning Dreams into Reality.</p>
+            <p class="copy">&copy; 2026 Shri Ram Event & Flower Decoration. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-img" id="fullImg" alt="Expanded Event Photo">
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
